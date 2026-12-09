@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jctechnicalacademy.netlify.app/sitemap.xml
