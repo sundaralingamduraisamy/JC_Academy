@@ -189,6 +189,14 @@ dialog{max-width:640px;width:calc(100% - 32px);border:1px solid var(--line);bord
 dialog::backdrop{background:#020816d9;backdrop-filter:blur(6px)}dialog h2{font-size:34px;margin-bottom:18px}
 .rv{opacity:0;transform:translateY(40px);transition:opacity 1s,transform 1s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
 
+
+/* chapter steps (why + journey) */
+.chip3{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip3 span{font-size:14px;font-weight:600;padding:8px 14px;border-radius:999px;border:1px solid color-mix(in srgb,var(--c) 55%,transparent);background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--ink)}
+.trk .bar3{height:3px;width:120px;border-radius:3px;background:linear-gradient(90deg,var(--c),transparent);margin:26px 0 0}
+.panel .big3{font-size:clamp(18px,1.6vw,21px);color:#d6e0f7;line-height:1.55}
+.sub{font-size:13px;font-weight:700;color:var(--c);margin-bottom:10px;display:block}
+.qt{position:relative;text-align:center}.qt blockquote{margin:0 auto;text-shadow:0 4px 40px #050d22}.qt cite{justify-content:center}
 /* intro loader */
 #intro{position:fixed;inset:0;z-index:100;display:grid;place-items:center;background:#030918;transition:clip-path 1.1s cubic-bezier(.8,0,.2,1)}
 #intro.out{clip-path:inset(0 0 100% 0)}
@@ -263,8 +271,9 @@ dialog::backdrop{background:#020816d9;backdrop-filter:blur(6px)}dialog h2{font-s
 .ticket{animation:flipT .9s cubic-bezier(.2,1.2,.3,1);transform-origin:top;perspective:900px}
 @keyframes flipT{from{transform:rotateX(-90deg);opacity:0}}
 .ct:hover .pin b{animation-duration:1s}
-@media(max-width:1000px){.hero{min-height:auto;padding-top:44vh}.chap{display:none}.hz{height:auto}.hz .stk{position:relative;height:auto;padding:90px 0}.hz .rail{flex-direction:column;width:auto;transform:none!important}.jc{width:100%;height:auto;min-height:300px;transform:none!important}.jp{display:none}.mqx{padding:40px 0}}
-@media(max-width:1000px){.links{display:none}.hgrid,.book{grid-template-columns:minmax(0,1fr)}.bento{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.b1,.b2,.b3,.b4{grid-column:span 2}.jr{grid-template-columns:minmax(0,1fr);gap:26px}.jr::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--gold),var(--blue),var(--violet),var(--pink))}.jr div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px}.jr b{grid-row:span 2;margin:0}.cgrid{grid-template-columns:minmax(0,1fr)}.panel{background:#050d22c4;backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:28px;padding:26px 20px}.trk{min-height:auto;padding:42vh 0 10vh}.scroll{display:none}}
+@media(max-width:1000px){.chap{display:none}.hz{height:auto}.hz .stk{position:relative;height:auto;padding:90px 0}.hz .rail{flex-direction:column;width:auto;transform:none!important}.jc{width:100%;height:auto;min-height:300px;transform:none!important}.jp{display:none}.mqx{padding:40px 0}}
+@media(max-width:1000px){.links{display:none}.hgrid,.book{grid-template-columns:minmax(0,1fr)}.bento{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.b1,.b2,.b3,.b4{grid-column:span 2}.jr{grid-template-columns:minmax(0,1fr);gap:26px}.jr::before{left:27px;right:auto;top:0;bottom:0;width:2px;height:auto;background:linear-gradient(180deg,var(--gold),var(--blue),var(--violet),var(--pink))}.jr div{display:grid;grid-template-columns:56px minmax(0,1fr);gap:0 18px}.jr b{grid-row:span 2;margin:0}.cgrid{grid-template-columns:minmax(0,1fr)}.scroll{display:none}.panel{width:min(520px,52vw)}}
+@media(max-width:760px){.hero{min-height:auto;padding-top:44vh}.panel{width:100%;background:#050d22c4;backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:28px;padding:26px 20px}.trk{min-height:auto;padding:40vh 0 10vh}.qt{text-align:center}.qt cite{justify-content:center}}
 @media(max-width:600px){.f2{grid-template-columns:minmax(0,1fr)}header.top .btn{display:none}.cr .bd{padding-left:6px}details.cr summary{grid-template-columns:32px minmax(0,1fr) auto;gap:10px}.bx{min-height:220px;padding:24px}.orb{width:100px;height:100px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before{animation:none!important}.rv{opacity:1;transform:none}.qt blockquote .w{opacity:1}}
 </style>
@@ -301,20 +310,18 @@ dialog::backdrop{background:#020816d9;backdrop-filter:blur(6px)}dialog h2{font-s
 </div></section>
 <div id="trackList"></div>
 
-<section class="sec" id="why" data-scene="0" data-dim><div class="wrap">
- <div class="rv"><span class="eye">Why JC</span><h2 class="d">More than just<br><span class="s">software lessons.</span></h2></div>
- <div class="bento">
-  <article class="bx b1 rv"><div class="orb"></div><span class="big">1</span><h3>Practical-first</h3><p>Learn tools through guided exercises and project-style tasks.</p></article>
-  <article class="bx b2 rv"><div class="clock"></div><span class="big">2</span><h3>Flexible access</h3><p>Attend online sessions and revisit available recorded lessons.</p></article>
-  <article class="bx b3 rv"><div class="rings"><i></i><i></i><i></i></div><span class="big">3</span><h3>Personal guidance</h3><p>Get learning support and feedback as you work through topics.</p></article>
-  <article class="bx b4 rv"><div class="cube"><div></div><div></div><div></div><div></div><div></div><div></div></div><span class="big">4</span><h3>Career preparation</h3><p>Build your portfolio and receive placement guidance.</p></article>
- </div>
+<section class="intro" id="why" data-scene="4"><div class="wrap rv">
+ <span class="eye">Why JC</span>
+ <h2 class="d">More than just<br><span class="s">software lessons.</span></h2>
 </div></section>
+<div id="whyList"></div>
 
-<section class="hz" id="journey" data-scene="0" data-dim><div class="stk">
- <div class="jhd"><span class="eye">Your journey</span><h2 class="d">Learn by doing. <span class="s">Grow by creating.</span></h2></div>
- <div class="rail" id="rail"></div><div class="jp"><i id="jpi"></i></div>
+<section class="intro" id="journey" data-scene="8" data-step="0"><div class="wrap rv">
+ <span class="eye">Your journey</span>
+ <h2 class="d">Learn by doing.<br><span class="s">Grow by creating.</span></h2>
+ <p class="big3" style="font-size:19px;color:#cbd7f2;margin-top:24px;max-width:56ch">JC Technical Academy is a learning initiative from Erode, Tamil Nadu. Trainer guidance, practice tasks, project-based learning and recorded lessons keep every student moving up, one milestone at a time.</p>
 </div></section>
+<div id="jrList"></div>
 
 <section class="sec" id="demo" data-scene="0" data-dim><div class="wrap">
  <div class="book">
@@ -422,7 +429,7 @@ const mq=ALL.map(n=>`<span>${n}</span>`).join('');$('#mq1').innerHTML=mq+mq;
 const mq2=['AutoCAD','Revit','SketchUp','BIM','Python','Machine Learning','Gen AI','Figma','Video Editing'].map(n=>`<span>${n}</span>`).join('');$('#mq2').innerHTML=mq2+mq2;
 // tracks
 let k=0;
-$('#trackList').innerHTML=TRACKS.map((t,i)=>`<section class="trk" id="${t.id}" data-scene="${i+1}" style="--c:${t.c}"><div class="wrap"><div class="panel rv"><span class="num">0${i+1}</span><h2 class="d">${t.t1} <span class="s">${t.t2}</span></h2><p>${t.p}</p><div class="list">${t.cs.map(c=>`<details class="cr"><summary><span class="no">${String(++k).padStart(2,'0')}</span><span class="nm">${c[0]}${c[3]?'<em>New</em>':''}</span><span class="pl" aria-hidden="true">+</span></summary><div class="bd"><p>${c[1]}</p><div class="tags">${c[2].map(x=>`<span>${x}</span>`).join('')}</div><div class="acts"><a class="btn g sm" href="#demo" data-course="${c[0]}">Book a demo <i>↗</i></a><a class="btn o sm" href="#contact" data-course="${c[0]}" data-enq>Enquire <i>↗</i></a></div></div></details>`).join('')}</div><p style="font-size:14px;color:var(--mute);margin-top:20px">Duration, fees, batch timings and software versions are shared during counselling.</p></div></div></section><section class="qt" data-scene="${i+1}"><div class="wrap"><blockquote>${t.q[0].split(' ').map(w=>`<span class="w">${w}</span>`).join(' ')}</blockquote><cite>${t.q[1]}</cite></div></section>`).join('');
+$('#trackList').innerHTML=TRACKS.map((t,i)=>`<section class="trk" id="${t.id}" data-scene="${i+1}" style="--c:${t.c}"><div class="wrap"><div class="panel rv"><span class="num">0${i+1}</span><h2 class="d">${t.t1} <span class="s">${t.t2}</span></h2><p>${t.p}</p><div class="list">${t.cs.map(c=>`<details class="cr"><summary><span class="no">${String(++k).padStart(2,'0')}</span><span class="nm">${c[0]}${c[3]?'<em>New</em>':''}</span><span class="pl" aria-hidden="true">+</span></summary><div class="bd"><p>${c[1]}</p><div class="tags">${c[2].map(x=>`<span>${x}</span>`).join('')}</div><div class="acts"><a class="btn g sm" href="#demo" data-course="${c[0]}">Book a demo <i>↗</i></a><a class="btn o sm" href="#contact" data-course="${c[0]}" data-enq>Enquire <i>↗</i></a></div></div></details>`).join('')}</div><p style="font-size:14px;color:var(--mute);margin-top:20px">Duration, fees, batch timings and software versions are shared during counselling.</p></div></div></section><section class="qt" data-scene="${i+1}" data-layout="center" data-dim=".32"><div class="wrap"><blockquote>${t.q[0].split(' ').map(w=>`<span class="w">${w}</span>`).join(' ')}</blockquote><cite>${t.q[1]}</cite></div></section>`).join('');
 $$('.cr')[0].open=true;
 $$('.courseSel').forEach(s=>s.innerHTML+=TRACKS.map(t=>`<optgroup label="${t.t1} ${t.t2}">${t.cs.map(c=>`<option>${c[0]}</option>`).join('')}</optgroup>`).join(''));
 document.addEventListener('click',e=>{const a=e.target.closest('[data-course]');if(a){$((a.hasAttribute('data-enq')?'#enqForm':'#demoForm')+' .courseSel').value=a.dataset.course}
@@ -459,8 +466,8 @@ $$('dialog').forEach(d=>d.addEventListener('close',()=>{if(location.hash=='#'+d.
 // reveal, quotes, nav
 const rio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}}),{threshold:.12});
 $$('.rv').forEach(el=>rio.observe(el));
-const qs=$$('.qt');let scene=0,dim=0;
-const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){scene=+e.target.dataset.scene;dim=e.target.hasAttribute('data-dim')?1:0}}),{rootMargin:'-49% 0px -49% 0px'});
+const qs=$$('.qt');let scene=0,dim=1,lay=0,step=0;
+const sio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const d=e.target.dataset;scene=+d.scene;dim=e.target.hasAttribute('data-dim')?(parseFloat(d.dim)||.4):1;lay=d.layout=='center'?1:0;if(d.step!=null)step=+d.step}}),{rootMargin:'-49% 0px -49% 0px'});
 $$('[data-scene]').forEach(s=>sio.observe(s));
 const onScroll=()=>{$('#top').classList.toggle('on',scrollY>40);
  qs.forEach(q=>{const r=q.getBoundingClientRect(),p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(innerHeight*.6))),ws=q.querySelectorAll('.w');ws.forEach((w,i)=>w.classList.toggle('on',i<p*ws.length+.5))})};
@@ -473,8 +480,15 @@ if(fine&&!reduce){const cu=$('#cur');cu.style.display='block';let cx=-99,cy=-99,
 
 
 // journey cards
-const JR=[['Free demo','See a live class, meet the trainer and ask anything.','#f5b301','#b36b00'],['Counselling','Choose the right course, batch and timing for your goals.','#2f7bff','#0b2c7a'],['Live classes','Online sessions with recorded lessons you can revisit.','#8b6cff','#3b1f9e'],['Projects','Practise on guided, project-style tasks that build real skill.','#ff5c9a','#8a1747'],['Career','Build your portfolio and get placement guidance.','#20c997','#0b5e4a']];
-$('#rail').innerHTML=JR.map((j,i)=>`<article class="jc" style="--c1:${j[2]};--c2:${j[3]}"><span class="sh"></span><span class="k">0${i+1}</span><div><h3>${j[0]}</h3><p>${j[1]}</p></div></article>`).join('');
+
+const WHY=[['Practical','-first','Learn tools through guided exercises and project-style tasks. You spend your time drawing, modelling, coding and designing, not just watching.',['Guided exercises','Project-style tasks','Hands-on from day one'],'#f5b301'],
+ ['Flexible','access','Attend live online sessions and revisit available recorded lessons whenever you need a refresher.',['Live online classes','Recorded lessons','Learn from anywhere'],'#7fb4ff'],
+ ['Personal','guidance','Get learning support and feedback from your trainer as you work through each topic.',['Trainer support','Feedback on your work','Doubt clearing'],'#b49bff'],
+ ['Career','preparation','Build a portfolio you can show and receive placement guidance as you finish.',['Portfolio building','Placement guidance','Career support'],'#3ddc97']];
+$('#whyList').innerHTML=WHY.map((w,i)=>`<section class="trk" data-scene="${i+4}" style="--c:${w[4]}"><div class="wrap"><div class="panel rv"><span class="num">${i+1}</span><span class="sub">The JC approach</span><h2 class="d">${w[0]}${w[1][0]=="-"?"":" "}<span class="s">${w[1]}</span></h2><p class="big3">${w[2]}</p><div class="chip3">${w[3].map(x=>`<span>${x}</span>`).join('')}</div><div class="bar3"></div></div></div></section>`).join('');
+const JR=[['Free demo','See a live class, meet the trainer and ask anything about the course.','#f5b301'],['Counselling','Choose the right course, batch and timing for your background and goals.','#7fb4ff'],['Live classes','Join online sessions, with recorded lessons you can revisit.','#b49bff'],['Projects','Practise on guided, project-style tasks that build real skill.','#ff7eb0'],['Career','Build your portfolio and get placement guidance.','#3ddc97']];
+$('#jrList').innerHTML=JR.map((j,i)=>`<section class="trk" data-scene="8" data-step="${i}" style="--c:${j[2]}"><div class="wrap"><div class="panel rv"><span class="num">0${i+1}</span><span class="sub">Milestone ${i+1} of 5</span><h2 class="d">${j[0]}</h2><p class="big3">${j[1]}</p>${i==0?'<div class="acts" style="margin-top:24px"><a class="btn g" href="#demo">Book a free demo <i>↗</i></a></div>':''}<div class="bar3"></div></div></div></section>`).join('');
+$$('#whyList .rv,#jrList .rv').forEach(el=>rio.observe(el));$$('#whyList [data-scene],#jrList [data-scene]').forEach(x=>sio.observe(x));
 // FAQ
 const FAQ=[['What are the fees and course duration?','Fees, duration, batch timings and software versions are shared during counselling, so you get the details for the exact course and batch you choose. Book a free demo or call +91 63809 05480.'],
  ['Are the classes online?','Yes. You attend live online sessions and can revisit available recorded lessons.'],
@@ -492,15 +506,11 @@ CH.forEach(c=>{const el=document.getElementById(c[0]);if(el)cio.observe(el)});
 const cnt=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const el=e.target,n=+el.dataset.n,t0=performance.now();cnt.unobserve(el);
  const st=tt=>{const k=Math.min(1,(tt-t0)/1400);el.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(st)};requestAnimationFrame(st)}));
 $$('[data-n]').forEach(el=>cnt.observe(el));
-// scroll-linked: progress bar + horizontal journey
-const hz=$('#journey'),rail=$('#rail'),jpi=$('#jpi'),bar=$('#bar');
-const onS2=()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${max>0?scrollY/max:0})`;
- if(innerWidth>1000){const r=hz.getBoundingClientRect(),p=Math.min(1,Math.max(0,-r.top/(r.height-innerHeight))),dx=Math.max(0,rail.scrollWidth-innerWidth);
-  rail.style.transform=`translateX(${-p*dx}px)`;jpi.style.transform=`scaleX(${p})`;
-  rail.querySelectorAll('.jc').forEach(c=>{const b=c.getBoundingClientRect(),d=(b.left+b.width/2-innerWidth/2)/innerWidth;c.style.transform=`rotateY(${-d*38}deg) translateZ(${-Math.abs(d)*160}px)`})}};
-addEventListener('scroll',onS2,{passive:true});addEventListener('resize',onS2);onS2();
+// progress bar
+const bar=$('#bar');const onS2=()=>{const max=document.documentElement.scrollHeight-innerHeight;bar.style.transform=`scaleX(${max>0?scrollY/max:0})`};
+addEventListener('scroll',onS2,{passive:true});onS2();
 // 3D tilt on bento + contact cards
-if(fine&&!reduce)$$('.bx,.ct').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',x*14+'deg');c.style.setProperty('--rx',-y*14+'deg');if(c.classList.contains('ct'))c.style.transform=`perspective(900px) rotateX(${-y*10}deg) rotateY(${x*10}deg) translateY(-4px)`});c.addEventListener('pointerleave',()=>{c.style.removeProperty('--ry');c.style.removeProperty('--rx');c.style.transform=''})});
+if(fine&&!reduce)$$('.ct').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.setProperty('--ry',x*14+'deg');c.style.setProperty('--rx',-y*14+'deg');if(c.classList.contains('ct'))c.style.transform=`perspective(900px) rotateX(${-y*10}deg) rotateY(${x*10}deg) translateY(-4px)`});c.addEventListener('pointerleave',()=>{c.style.removeProperty('--ry');c.style.removeProperty('--rx');c.style.transform=''})});
 // intro loader
 const intro=$('#intro'),ctr=$('#ctr');let introDone=false;
 const endIntro=()=>{if(introDone)return;introDone=true;ctr.textContent='100';intro.classList.add('out');setTimeout(()=>intro.remove(),1200)};
@@ -610,21 +620,82 @@ const flow=new THREE.Points(flowG,new THREE.PointsMaterial({color:0xf5d36b,size:
 // Design: floating colour swatches
 const sw=(()=>{const s=new THREE.Shape(),W=1,H=1.3,r=.14,X=-W/2,Y=-H/2;s.moveTo(X+r,Y);s.lineTo(X+W-r,Y);s.quadraticCurveTo(X+W,Y,X+W,Y+r);s.lineTo(X+W,Y+H-r);s.quadraticCurveTo(X+W,Y+H,X+W-r,Y+H);s.lineTo(X+r,Y+H);s.quadraticCurveTo(X,Y+H,X,Y+H-r);s.lineTo(X,Y+r);s.quadraticCurveTo(X,Y,X+r,Y);return new THREE.ExtrudeGeometry(s,{depth:.06,bevelEnabled:true,bevelSize:.02,bevelThickness:.02,bevelSegments:3})})();
 const swatches=[0x2f7bff,0xf5b301,0x8b6cff,0x20c997,0xff5c9a].map((c,i)=>{const m=new THREE.Mesh(sw,new THREE.MeshPhysicalMaterial({color:c,metalness:.2,roughness:.25,clearcoat:1}));m.scale.setScalar(.7);m3.add(m);return m});
+
+// ===== Why JC scenes =====
+const metalB=new THREE.MeshPhysicalMaterial({color:0x2f7bff,metalness:.9,roughness:.2,clearcoat:1,envMapIntensity:1.6});
+const metalG=new THREE.MeshPhysicalMaterial({color:0xffc933,metalness:.85,roughness:.22,clearcoat:1,envMapIntensity:1.6,emissive:0x5a3a00,emissiveIntensity:.35});
+const metalW=new THREE.MeshPhysicalMaterial({color:0xdfe8ff,metalness:.6,roughness:.25,clearcoat:1});
+// 4: gears (Practical-first)
+const m4=mk();const gearGeo=(R0,n,th)=>{const sh=new THREE.Shape(),Ri=R0*.82;for(let k=0;k<n*4;k++){const a=k/(n*4)*Math.PI*2,r=(k%4<2)?R0:Ri;const x=Math.cos(a)*r,y=Math.sin(a)*r;k?sh.lineTo(x,y):sh.moveTo(x,y)}sh.closePath();
+ const hole=new THREE.Path();hole.absarc(0,0,R0*.28,0,Math.PI*2,true);sh.holes.push(hole);
+ const g=new THREE.ExtrudeGeometry(sh,{depth:th,bevelEnabled:true,bevelThickness:.05,bevelSize:.04,bevelSegments:3,curveSegments:24});g.center();return g};
+const gA=new THREE.Mesh(gearGeo(1.35,14,.4),metalG);gA.position.set(-.85,.45,0);m4.add(gA);
+const gB=new THREE.Mesh(gearGeo(.9,10,.4),metalB);gB.position.set(1.32,-.55,.05);m4.add(gB);
+const gC=new THREE.Mesh(gearGeo(.6,8,.4),metalW);gC.position.set(.55,1.75,-.1);m4.add(gC);
+[gA,gB,gC].forEach(g=>{const ax=new THREE.Mesh(new THREE.CylinderGeometry(.16,.16,.7,24),metalW);ax.rotation.x=Math.PI/2;ax.position.copy(g.position);m4.add(ax)});
+glow(m4,0xf5b301,9);
+// 5: laptop with recorded lesson (Flexible access)
+const m5=mk();const lap=new THREE.Group();m5.add(lap);
+const scC=document.createElement('canvas');scC.width=640;scC.height=400;const scX=scC.getContext('2d');const scT=new THREE.CanvasTexture(scC);scT.encoding=THREE.sRGBEncoding;
+const drawScreen=k=>{const x=scX,g=x.createLinearGradient(0,0,640,400);g.addColorStop(0,'#0e2d6e');g.addColorStop(1,'#071233');x.fillStyle=g;x.fillRect(0,0,640,400);
+ x.strokeStyle='rgba(127,180,255,.25)';x.lineWidth=1;for(let i=0;i<640;i+=32){x.beginPath();x.moveTo(i,0);x.lineTo(i,400);x.stroke()}for(let i=0;i<400;i+=32){x.beginPath();x.moveTo(0,i);x.lineTo(640,i);x.stroke()}
+ x.fillStyle='rgba(245,179,1,.95)';x.beginPath();x.arc(320,175,62,0,7);x.fill();x.fillStyle='#071233';x.beginPath();x.moveTo(300,140);x.lineTo(300,210);x.lineTo(355,175);x.closePath();x.fill();
+ x.fillStyle='#fff';x.font='700 30px Manrope, sans-serif';x.fillText('Recorded lesson',36,56);x.fillStyle='#ff5c5c';x.beginPath();x.arc(560,46,9,0,7);x.fill();x.fillStyle='#fff';x.font='700 22px Manrope, sans-serif';x.fillText('LIVE',575,54);
+ x.fillStyle='rgba(255,255,255,.2)';x.fillRect(36,330,568,8);x.fillStyle='#f5b301';x.fillRect(36,330,568*k,8);x.beginPath();x.arc(36+568*k,334,11,0,7);x.fill();scT.needsUpdate=true};
+drawScreen(.3);
+const base=new THREE.Mesh(new THREE.BoxGeometry(3.4,.12,2.3),metalW);base.position.y=-1;lap.add(base);
+const kb=new THREE.Mesh(new THREE.BoxGeometry(2.9,.02,1.3),new THREE.MeshStandardMaterial({color:0x1a2a55,roughness:.6}));kb.position.set(0,-.93,.2);lap.add(kb);
+const hinge=new THREE.Group();hinge.position.set(0,-.94,-1.12);lap.add(hinge);
+const lid=new THREE.Mesh(new THREE.BoxGeometry(3.4,2.2,.08),metalW);lid.position.y=1.1;hinge.add(lid);
+const scr=new THREE.Mesh(new THREE.PlaneGeometry(3.15,1.95),new THREE.MeshBasicMaterial({map:scT}));scr.position.set(0,1.1,.045);hinge.add(scr);
+const chips5=['Live class','Recorded','Anywhere'].map((tx,i)=>{const m=new THREE.Mesh(new THREE.PlaneGeometry(1.5,.44),new THREE.MeshBasicMaterial({map:tile(tx,['#ff5c5c','#f5b301','#7fb4ff'][i]),transparent:true,depthWrite:false,side:THREE.DoubleSide}));m5.add(m);return m});
+glow(m5,0x2f7bff,10);
+// 6: drafting compass from the logo (Personal guidance)
+const m6=mk();const cps=new THREE.Group();m6.add(cps);const L=3,b=.5;
+const hingeB=new THREE.Mesh(new THREE.SphereGeometry(.26,32,32),metalG);hingeB.position.y=1.6;cps.add(hingeB);
+const handle=new THREE.Mesh(new THREE.CylinderGeometry(.07,.07,.6,16),metalG);handle.position.y=2.05;cps.add(handle);
+const leg=(ang,mat,tip)=>{const pv=new THREE.Group();pv.position.y=1.6;pv.rotation.z=ang;const c=new THREE.Mesh(new THREE.CylinderGeometry(.09,.06,L,20),mat);c.position.y=-L/2;pv.add(c);
+ const tp=new THREE.Mesh(new THREE.ConeGeometry(.07,.3,16),tip);tp.rotation.x=Math.PI;tp.position.y=-L-.12;pv.add(tp);cps.add(pv);return pv};
+leg(0,metalB,metalW);leg(b,metalB,metalG);
+const circR=L*Math.sin(b),circY=1.6-L*Math.cos(b)-.2,CN=160;
+const cp=[];for(let i=0;i<=CN;i++){const a=i/CN*Math.PI*2;cp.push(new THREE.Vector3(Math.cos(a)*circR,circY,-Math.sin(a)*circR))}
+const arc=new THREE.Line(new THREE.BufferGeometry().setFromPoints(cp),new THREE.LineBasicMaterial({color:0xf5b301}));m6.add(arc);
+const paper=new THREE.Mesh(new THREE.CircleGeometry(2.4,64),new THREE.MeshBasicMaterial({map:bpT,transparent:true,opacity:.7,blending:THREE.AdditiveBlending,depthWrite:false}));paper.rotation.x=-Math.PI/2;paper.position.y=circY-.02;m6.add(paper);
+glow(m6,0x8b6cff,9);
+// 7: stairs to a trophy (Career preparation)
+const m7=mk();const steps7=[];
+for(let i=0;i<6;i++){const g=new THREE.BoxGeometry(1.2,.32,1.4);const st=new THREE.Mesh(g,i==5?metalG:metalW);st.add(new THREE.LineSegments(new THREE.EdgesGeometry(g),new THREE.LineBasicMaterial({color:0x7fb4ff})));st.userData.p=new THREE.Vector3(-2.4+i*.78,-2.3+i*.5,0);st.position.copy(st.userData.p);m7.add(st);steps7.push(st)}
+const cup=new THREE.Mesh(new THREE.LatheGeometry([[0,0],[.42,0],[.42,.08],[.12,.16],[.1,.5],[.2,.62],[.55,.95],[.62,1.5],[.56,1.52],[0,1.1]].map(q=>new THREE.Vector2(q[0],q[1])),48),metalG);
+cup.position.set(1.5,1.1,0);m7.add(cup);
+const star=new THREE.Mesh(new THREE.OctahedronGeometry(.32),new THREE.MeshPhysicalMaterial({color:0xffffff,metalness:.2,roughness:.05,clearcoat:1,emissive:0xf5b301,emissiveIntensity:.6}));star.position.set(1.5,3.1,0);m7.add(star);
+glow(m7,0x3ddc97,9);
+// 8: journey spiral with 5 milestones
+const m8=mk();const sp8=[];for(let i=0;i<=120;i++){const a=i*.105,r=2.3;sp8.push(new THREE.Vector3(Math.cos(a)*r,-2.6+i*.045,Math.sin(a)*r))}
+const path=new THREE.CatmullRomCurve3(sp8);
+m8.add(new THREE.Mesh(new THREE.TubeGeometry(path,300,.05,12,false),new THREE.MeshStandardMaterial({color:0x1a3a7a,emissive:0x0f2a6a,emissiveIntensity:.6,roughness:.4})));
+const brP=path.getPoints(400);const brG=new THREE.BufferGeometry().setFromPoints(brP);const bright=new THREE.Line(brG,new THREE.LineBasicMaterial({color:0xf5b301}));m8.add(bright);
+const MC=[0xf5b301,0x7fb4ff,0xb49bff,0xff7eb0,0x3ddc97];
+const miles=MC.map((c,i)=>{const m=new THREE.Mesh(new THREE.SphereGeometry(.24,32,32),new THREE.MeshPhysicalMaterial({color:c,emissive:c,emissiveIntensity:.25,metalness:.3,roughness:.2,clearcoat:1}));m.position.copy(path.getPoint(i/4));m8.add(m);
+ const rg=new THREE.Mesh(new THREE.TorusGeometry(.42,.02,8,48),new THREE.MeshBasicMaterial({color:c,transparent:true,opacity:.6}));m.add(rg);return m});
+const comet=new THREE.Mesh(new THREE.SphereGeometry(.13,24,24),new THREE.MeshBasicMaterial({color:0xffffff}));m8.add(comet);
+const cg=new THREE.Sprite(new THREE.SpriteMaterial({map:gtx,color:0xf5d36b,transparent:true,blending:THREE.AdditiveBlending,depthWrite:false}));cg.scale.set(1.4,1.4,1);comet.add(cg);
+glow(m8,0x2f7bff,10);m8.userData.k=.66;m5.userData.k=.74;m7.userData.k=.8;m7.position.y=-.3;
 // dust
 const dp=[];for(let i=0;i<1400;i++)dp.push((Math.random()-.5)*60,(Math.random()-.5)*40,-Math.random()*40+5);
 const dg=new THREE.BufferGeometry();dg.setAttribute('position',new THREE.Float32BufferAttribute(dp,3));
 const dust=new THREE.Points(dg,new THREE.PointsMaterial({color:0x9fc0ff,size:.05,transparent:true,opacity:.7}));S.add(dust);
 let w=0,h=0,narrow=false;
-const size=()=>{w=innerWidth;h=innerHeight;narrow=w<1000;R.setSize(w,h,false);C.aspect=w/h;
- if(narrow)C.setViewOffset(w,h,0,h*.29,w,h);else C.setViewOffset(w,h,-w*.28,-h*.03,w,h);C.updateProjectionMatrix()};
+const size=()=>{w=innerWidth;h=innerHeight;narrow=w<760;R.setSize(w,h,false);C.aspect=w/h;
+ C.updateProjectionMatrix()};
 size();const ro=new ResizeObserver(size);ro.observe(document.body);
 let mx=0,my=0,sx=0,sy=0;if(fine)addEventListener('pointermove',e=>{mx=e.clientX/w-.5;my=e.clientY/h-.5});
-const clk=new THREE.Clock();let t=0,act=[0,0,0,0],cd=0;
+const clk=new THREE.Clock();let t=0,act=objs.map(()=>0),cd=0,lc=0,ju=0;
 const ease=x=>1-Math.pow(1-x,3);
 const loop=()=>{requestAnimationFrame(loop);const dt=Math.min(clk.getDelta(),.05);t+=reduce?0:dt;const kk=reduce?1:1-Math.pow(.015,dt);
- sx+=(mx-sx)*.06;sy+=(my-sy)*.06;cd+=((dim?.4:1)-cd)*kk;cv.style.opacity=cd;
+ sx+=(mx-sx)*.06;sy+=(my-sy)*.06;cd+=(dim-cd)*kk;cv.style.opacity=cd;lc+=(lay-lc)*kk;
+ C.setViewOffset(w,h,narrow?0:-w*.27*(1-lc),narrow?h*.19*(1-lc):-h*.02,w,h);C.updateProjectionMatrix();
  objs.forEach((o,i)=>{const tg=i==scene?1:0;o.userData.w+=(tg-o.userData.w)*kk;const v=o.userData.w;o.visible=v>.005;
-  const s=ease(v)*(narrow?(i==0?.5:.6):i==0?1:.86)*(i==0?.74:1);o.scale.setScalar(Math.max(.001,s));o.rotation.y=(1-v)*2.2+sx*.6;o.rotation.x=sy*.35;o.position.y=(1-v)*-1.5;o.position.x=narrow||i==0?0:.75;
+  const s=ease(v)*(narrow?(i==0?.5:.62):i==0?1:.86)*(i==0?.74:1)*(o.userData.k||1)*(1-lc*.15);o.scale.setScalar(Math.max(.001,s));o.rotation.y=(1-v)*2.2+sx*.6;o.rotation.x=sy*.35;o.position.y=(1-v)*-1.5;o.position.x=narrow||i==0?0:.75*(1-lc);
   if(tg&&!act[i])act[i]=t;if(!tg&&v<.01)act[i]=0});
  const hp=Math.min(1,scrollY/h);
  mono.rotation.y=Math.sin(t*.5)*.25+hp*1.2;mono.rotation.x=Math.sin(t*.35)*.08;
@@ -639,6 +710,15 @@ const loop=()=>{requestAnimationFrame(loop);const dt=Math.min(clk.getDelta(),.05
  bpl.rotation.z=t*.05;crane.rotation.y=Math.sin(t*.4)*.6;
  {const pa=flowG.attributes.position.array;let q=0;streams.forEach((c,i)=>{for(let j=0;j<SP;j++){const u=((t*.25+j/SP+i*.13)%1),v=c.getPoint(u);pa[q++]=v.x;pa[q++]=v.y;pa[q++]=v.z}});flowG.attributes.position.needsUpdate=true}
  swatches.forEach((m,i)=>{const a=t*.35+i*1.257;m.position.set(Math.cos(a)*3,Math.sin(a*1.7)*1.4,Math.sin(a)*1.8);m.rotation.set(Math.sin(t+i)*.5,a+1.5,Math.cos(t*.7+i)*.3)});
+
+ if(m4.visible){gA.rotation.z=t*.5;gB.rotation.z=-t*.5*1.4+.2;gC.rotation.z=-t*.5*2.25}
+ if(m5.visible){const k=act[5]?Math.min(1,(t-act[5])*.9):0;hinge.rotation.x=reduce?0:(1-ease(k))*Math.PI*.5-.12*ease(k);drawScreen(((t*.05)%1));lap.rotation.y=-.35+Math.sin(t*.4)*.12;
+  chips5.forEach((m,i)=>{const a=t*.4+i*2.1;m.position.set(Math.cos(a)*2.3,1.3+Math.sin(a*1.3)*.4,Math.sin(a)*1.4+.4);m.quaternion.copy(C.quaternion)})}
+ if(m6.visible){const k=act[6]?((t-act[6])*.35)%1.25:0;cps.rotation.y=Math.min(1,k)*Math.PI*2;arc.geometry.setDrawRange(0,Math.floor(Math.min(1,k)*CN)+1);cps.rotation.x=.08}
+ if(m7.visible){steps7.forEach((st,i)=>{const k=act[7]?Math.min(1,Math.max(0,(t-act[7])*1.8-i*.25)):1,e=reduce?1:ease(k);st.position.y=st.userData.p.y-(1-e)*3;st.scale.setScalar(Math.max(.001,e))});cup.rotation.y=t*.8;star.rotation.set(t,t*1.3,0);star.position.y=3.1+Math.sin(t*2)*.12}
+ if(m8.visible){ju+=(step/4-ju)*kk*.8;const cpos=path.getPoint(Math.min(1,ju));comet.position.copy(cpos);bright.geometry.setDrawRange(0,Math.floor(ju*400)+1);
+  miles.forEach((m,i)=>{const on=i<=step+.01;const sc=on?(i==step?1.45+Math.sin(t*4)*.1:1.1):.8;m.scale.setScalar(sc);m.material.emissiveIntensity=on?.9:.15;m.children[0].rotation.set(t*(1+i*.2),t*.7,0)});
+  m8.rotation.y=-ju*Math.PI*1.2+(1-m8.userData.w)*2.2+sx*.6}
  dust.rotation.y=t*.01+sx*.05;dust.position.y=-scrollY*.002;
  C.position.x=sx*.6;C.position.y=-sy*.4;C.position.z=12;C.lookAt(0,0,0);
  R.render(S,C)};
