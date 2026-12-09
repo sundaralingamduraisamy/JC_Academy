@@ -10,7 +10,9 @@ An immersive, single-page 3D site built with plain HTML, CSS, JavaScript and [th
   - Civil & BIM: AutoCAD, Revit Architecture & Structure, SketchUp & Rendering, BIM & Quantity Surveying
   - Data & AI: Data Science, AI & Machine Learning, Generative AI
   - Design & Media: UI/UX Design, UI/UX with AI, Graphic Design & Video Editing with AI
-- Why JC, a 3D journey carousel, FAQ, contact, privacy and terms
+- Why JC: four 3D scenes (gears, laptop, drafting compass, stairs to a trophy)
+- Journey: a 3D spiral path with five milestones
+- FAQ, contact, privacy and terms
 - **Free demo booking** with a day and time picker
 - Enquiry form
 
